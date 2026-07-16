@@ -8,7 +8,7 @@
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-f38020?style=flat-square&logo=cloudflare&logoColor=white)](https://pages.cloudflare.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
-> Format JSON, convert Word → PDF, decode JWTs, test dead pixels, build GitHub Actions YAML, check WCAG contrast — all local in your browser. No account required.
+> Format JSON, convert Word → PDF, decode JWTs, test dead pixels, build GitHub Actions YAML, check WCAG contrast - all local in your browser. No account required.
 
 **Live:** [https://chisel-app.pages.dev](https://chisel-app.pages.dev)
 
@@ -16,20 +16,35 @@
 
 ## Screenshots
 
-### Home bench
-![Chisel home — light mode](docs/screenshots/home-light.png)
+### Home bench (light)
 
-### Dark mode
-![Chisel home — dark mode](docs/screenshots/home-dark.png)
+![Chisel home light mode](docs/screenshots/home-light.png)
+
+*Landing page in light mode: sidebar with all 200 tools, search with Ctrl+Q, featured cards, and Mobile / Desk / File converter / GitHub bench sections.*
+
+### Home bench (dark)
+
+![Chisel home dark mode](docs/screenshots/home-dark.png)
+
+*Same home layout in dark mode - soft charcoal panels, accent green highlights, and the theme toggle in the top bar.*
 
 ### JSON Diff
+
 ![JSON Diff tool](docs/screenshots/tool-json-diff.png)
 
+*JSON Diff tool open: paste two JSON blobs side by side and get a path-by-path list of what changed (adds, removes, value updates).*
+
 ### cURL → fetch()
+
 ![cURL to fetch converter](docs/screenshots/tool-curl-fetch.png)
 
+*cURL → fetch() converter: paste a cURL command from docs or DevTools and get ready-to-run JavaScript `fetch()` code with method, headers, and body.*
+
 ### Tool workspace (dark)
+
 ![Tool workspace dark](docs/screenshots/tool-dark.png)
+
+*A tool page in dark mode showing the full workspace: category crumb, tool title with help (?), favorites, theme switch, and the active editor panels.*
 
 ---
 
@@ -38,7 +53,7 @@
 Most “tool dump” sites are noisy, ad-heavy, or send your data to a server. Chisel is built like a **developer workbench**:
 
 - **200 tools** across API, crypto, text, GitHub, converters, design, and PC/display
-- **Runs in the browser** — favorites & drafts stay on your device
+- **Runs in the browser** - favorites & drafts stay on your device
 - **Ctrl+Q palette** for instant jump
 - **First-visit help** on every tool (what / how / examples)
 - **Light & dark** themes
@@ -148,4 +163,4 @@ Made by **Xusnitdinov Azizbek**
 
 ## License
 
-MIT — free to use, fork, and ship in your own projects.
+MIT - free to use, fork, and ship in your own projects.
