@@ -1,0 +1,12 @@
+name = "chisel-api"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "chisel"
+database_id = "REPLACE_WITH_D1_ID"
+
+[vars]
+APP_ORIGIN = "http://localhost:5173"
+WORKER_ORIGIN = "http://localhost:8787"

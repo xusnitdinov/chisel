@@ -1,0 +1,4 @@
+# Cloudflare Pages local secrets (do NOT commit real values)
+GOOGLE_CLIENT_ID=your-google-oauth-client-id.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=your-google-oauth-client-secret
+SESSION_SECRET=change-me-to-a-long-random-string
