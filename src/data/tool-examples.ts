@@ -1,7 +1,8 @@
 export const TOOL_EXAMPLES: Record<string, string[]> = {
   "api-checker": [
     "Paste a sk-... OpenAI key and pick OpenAI to verify it works.",
-    "Try Anthropic with a claude key to see model list latency."
+    "Try Anthropic with a claude key to see model list latency.",
+    "Pick xAI (Grok) and paste an xAI key to list models at api.x.ai."
   ],
   "http-playground": [
     "GET https://httpbin.org/get with no body to inspect headers.",

@@ -50,6 +50,13 @@ const PROVIDERS: Provider[] = [
     buildHeaders: (key) => ({ Authorization: `Bearer ${key}` }),
   },
   {
+    id: "xai",
+    name: "xAI (Grok)",
+    baseUrl: "https://api.x.ai/v1",
+    path: "/models",
+    buildHeaders: (key) => ({ Authorization: `Bearer ${key}` }),
+  },
+  {
     id: "custom",
     name: "Custom (OpenAI-compatible)",
     baseUrl: "",
