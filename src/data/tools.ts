@@ -36,9 +36,9 @@ export const TOOLS: ToolMeta[] = [
   {
     id: "api-checker",
     name: "AI API Checker",
-    description: "Test OpenAI, Anthropic, Gemini, Groq, OpenRouter, or custom keys.",
+    description: "Test OpenAI, Anthropic, Gemini, Groq, OpenRouter, xAI (Grok), or custom keys.",
     category: "API & Network",
-    keywords: ["openai", "anthropic", "gemini", "key", "llm"],
+    keywords: ["openai", "anthropic", "gemini", "xai", "grok", "key", "llm"],
     featured: true,
   },
   {

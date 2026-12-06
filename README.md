@@ -12,6 +12,8 @@
 
 **Live:** [https://chisel-app.pages.dev](https://chisel-app.pages.dev)
 
+**Built with Grok.** Chisel was built with Grok models in [Grok Build](https://x.ai/build) (formerly Cursor).
+
 ---
 
 ## Screenshots
